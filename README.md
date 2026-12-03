@@ -1,12 +1,16 @@
 # Algorithm Problem Solving
 알고리즘 문제들의 풀이 코드 저장소<br>
-백준(Baekjoon)에서 푼 알고리즘 문제를 **BaekjoonHub**를 활용해 자동 커밋
+solved.ac와 프로그래머스에서 푼 알고리즘 문제를 **BaekjoonHub**를 활용해 자동 commit
 <br><br>
 
 ## 문제 풀이 환경
-- 플랫폼: 백준 (Baekjoon Online Judge)
-- 자동 업로드 도구: BaekjoonHub
-- 언어: Python, C
+### 플랫폼
+- solved.ac
+- 프로그래머스
+### 자동 업로드 도구
+- BaekjoonHub
+### 언어
+<img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
 <br><br>
 
 ### [📚 Study Notes](Study/README.md)
