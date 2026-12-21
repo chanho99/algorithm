@@ -10,11 +10,11 @@
 <br>
 
 ## 📖 JavaScript
-- [Basic](js-basic.md)
+- [Basic](jsBasic.md)
 <br>
 
 ## 📖 Python
-- [Basic](basic.md)
+- [Basic](pythonBasic.md)
 <br>
 
 ## 🏷️ 태그 별 학습
