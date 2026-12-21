@@ -9,7 +9,11 @@
 - 문제를 풀고 나서 ➡ 어떤 상황에서 어떤 알고리즘/자료구조/테크닉 확인 후 정리<br>
 <br>
 
-## 📖 Python 기초
+## 📖 JavaScript
+- [Basic](js-basic.md)
+<br>
+
+## 📖 Python
 - [Basic](basic.md)
 <br>
 
