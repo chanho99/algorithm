@@ -10,7 +10,10 @@ solved.ac와 프로그래머스에서 푼 알고리즘 문제를 **BaekjoonHub**
 ### 자동 업로드 도구
 - BaekjoonHub
 ### 언어
-<img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
+<div>
+  <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor=white">
+</div>
 <br><br>
 
 ### [📚 Study Notes](Study/README.md)
