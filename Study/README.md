@@ -11,6 +11,7 @@
 
 ## 📖 JavaScript
 - [Basic](jsBasic.md)
+- [Algorithm](jsAlgorithm.md)
 <br>
 
 ## 📖 Python
