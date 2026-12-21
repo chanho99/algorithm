@@ -97,7 +97,7 @@ console.log(b)
 ```
 <br>
 
-## 특정 값
+## 누적해서 하나의 값 만들기
 ### reduce
 ```javascript
 const numbers = [1, 2, 3, 4, 5]
