@@ -15,11 +15,8 @@
 
 ## 📖 Python
 - [Basic](pythonBasic.md)
+- [Algorithm](pythonAlgorithm.md)
 <br>
-
-## 🏷️ 태그 별 학습
-- [DFS / BFS](DFS-BFS.md)
-<br><br><br><br>
 
 ---
 
