@@ -95,12 +95,34 @@ const result = numbers.filter(e => e % 2 === 0)
 console.log(result)  // [2, 4, 6]
 ```
 
+### slice
+- 배열이나 문자열 일부를 잘라서 새로 만들기
+```javascript
+배열.slice(시작, 끝)  // 시작은 포함, 끝은 미포함
+
+const arr = [10, 20, 30, 40, 50];
+
+arr.slice(1, 3)  // [20, 30]
+arr.slice(2)  // [30, 40, 50]
+arr.slice(-2)  // [40, 50]
+arr.slice()  // 전체 복사
+arr.slice(0, 0)  // []
+
+'hello'.slice(1, 3)  // 'el'
+```
+
 ### reduce
 - 누적해서 하나의 값 만들기
 ```javascript
+배열.reduce((누적값, 현재값) => 다음 누적값, 초기값)
+
 const numbers = [1, 2, 3, 4, 5]
-const result = numbers.reduce((total, e) => total + e, 0)
-console.log(result)  // 15
+numbers.reduce((acc, e) => acc + e, 0)  // 15
+numbers.reduce((acc, e) => acc + e, 10)  // 25
+numbers.reduce((acc, e) => Math.max(acc, e))  // 5
+
+[].reduce((acc, e) => acc + e, 0)  // 0
+[].reduce((acc, e) => acc + e)  // TypeError
 ```
 <br>
 
