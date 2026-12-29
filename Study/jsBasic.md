@@ -162,3 +162,16 @@ console.log(numbers)
 'Hello'.toUpperCase  // 'HELLO'
 'Hello'.toLowerCase  // 'hello'
 ```
+<br>
+
+## 6. 자주 쓰는 Math 함수
+```javascript
+Math.abs(x)  // 절댓값
+Math.max(a, b)  // 최댓값
+Math.min(a, b)  // 최솟값
+Math.floor(x)  // 내림
+Math.ceil(x)  // 올림
+Math.round(x)  // 반올림
+Math.sqrt(x)  // 제곱근
+Math.pow(a, b)  // 거듭제곱
+```
