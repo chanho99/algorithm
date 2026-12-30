@@ -128,31 +128,37 @@ numbers.reduce((acc, e) => Math.max(acc, e))  // 5
 
 ## 4. 정렬
 ### sort
-- 오름차순 정렬
+- 원본이 바뀜 (유지하려면 `[...numbers].sort()`)
 ```javascript
-let numbers = [3, 8, 1, 6, 9, 7, 4, 2, 5]
-numbers = numbers.sort((a, b) => a - b)
-console.log(numbers)
-```
-
-- 내림차순 정렬
-```javascript
-// 1. -1을 곱하기
-let numbers = [3, 8, 1, 6, 9, 7, 4, 2, 5]
-numbers = numbers.sort((a, b) => (a - b) * -1)
+// 오름차순 정렬
+numbers.sort((a, b) => a - b)
 console.log(numbers)
 
-// 2. b - a
-let numbers = [3, 8, 1, 6, 9, 7, 4, 2, 5]
-numbers = numbers.sort((a, b) => b - a)
+// 내림차순 정렬
+numbers.sort((a, b) => b - a)
 console.log(numbers)
 ```
-<br>
 
 ✅ sort()의 기본 정렬은 문자열 기준
 ```javascript
 [10, 9, 1, 2].sort()  // [1, 10, 2, 9]
 [10, 9, 1, 2].sort((a, b) => a - b)  // [1, 2, 9, 10]
+```
+
+### 문자열 정렬
+```javascript
+const arr = ['banana', 'apple', 'cherry']
+
+arr.sort()  // 사전 순
+arr.sort((a, b) => a.localeCompare(b))  // 사전 순
+arr.sort((a, b) => b.localeCompare(a))  // 사전 역순
+arr.sort((a, b) => a.length - b.length)  // 길이 순
+
+// n번째 글자 순, 같으면 사전 순
+strings.sort((a, b) => {
+  if (a[n] === b[n]) return a.localeCompare(b)
+  return a[n].localeCompare(b[n])
+})
 ```
 <br>
 
